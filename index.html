@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECH NEXUS Academy - Professional IT Ta'lim Markazi</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo-container">
+                <div class="logo">
+                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#B6B09F;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#000000;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="50" cy="50" r="45" fill="url(#logoGradient)" />
+                        <path d="M 30 35 L 50 25 L 70 35 L 70 65 L 50 75 L 30 65 Z" fill="none" stroke="#F2F2F2"
+                            stroke-width="3" />
+                        <circle cx="50" cy="50" r="8" fill="#F2F2F2" />
+                        <line x1="50" y1="50" x2="50" y2="25" stroke="#F2F2F2" stroke-width="2" />
+                        <line x1="50" y1="50" x2="70" y2="35" stroke="#F2F2F2" stroke-width="2" />
+                        <line x1="50" y1="50" x2="30" y2="35" stroke="#F2F2F2" stroke-width="2" />
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <h1>TECH NEXUS</h1>
+                    <p>Academy</p>
+                </div>
+            </div>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Bosh sahifa</a></li>
+                <li><a href="#courses">Kurslar</a></li>
+                <li><a href="#teachers">O'qituvchilar</a></li>
+                <li><a href="#about">Biz haqimizda</a></li>
+                <li><a href="#testimonials">Fikrlar</a></li>
+                <li><a href="#contact">Aloqa</a></li>
+                <li><button class="theme-toggle" onclick="toggleTheme()">🌓 Tema</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Kelajak Kasbini Bugun O'rganing!</h2>
+            <p>TECH NEXUS Academy - bu zamonaviy IT bilimlar markazi. O'zbekistonlik va xorijiy tajribali ustozlar bilan
+                professional darajada o'rganing!</p>
+            <button class="cta-button"
+                onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Ro'yxatdan
+                o'tish</button>
+        </div>
+        <div class="hero-image">
+            <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                <rect x="50" y="80" width="300" height="200" rx="10" fill="#F2F2F2" opacity="0.9" />
+                <rect x="70" y="100" width="80" height="60" rx="5" fill="#B6B09F" />
+                <rect x="160" y="100" width="80" height="60" rx="5" fill="#B6B09F" />
+                <rect x="250" y="100" width="80" height="60" rx="5" fill="#B6B09F" />
+                <rect x="70" y="180" width="260" height="80" rx="5" fill="#EAE4D5" />
+                <circle cx="200" cy="320" r="50" fill="#B6B09F" opacity="0.8" />
+                <path d="M 180 320 L 195 335 L 220 305" stroke="#F2F2F2" stroke-width="5" fill="none"
+                    stroke-linecap="round" />
+            </svg>
+        </div>
+    </section>
+
+    <section id="courses" class="courses">
+        <h2 class="section-title">Bizning Kurslarimiz</h2>
+        <div class="courses-grid">
+            <div class="course-card">
+                <div class="course-icon">🎨</div>
+                <h3>Grafik Dizayn</h3>
+                <p>Adobe Photoshop, Illustrator, Figma va boshqa zamonaviy dasturlar bilan professional dizayner
+                    bo'ling.</p>
+                <div class="course-types">
+                    <span class="course-type">Oddiy</span>
+                    <span class="course-type">Intensiv</span>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">💻</div>
+                <h3>Frontend Dasturlash</h3>
+                <p>HTML, CSS, JavaScript, React va Vue.js orqali zamonaviy web-saytlar yarating.</p>
+                <div class="course-types">
+                    <span class="course-type">Oddiy</span>
+                    <span class="course-type">Intensiv</span>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">⚙️</div>
+                <h3>Backend Dasturlash</h3>
+                <p>Python, Node.js, Database va API yaratish bo'yicha chuqur bilimlar oling.</p>
+                <div class="course-types">
+                    <span class="course-type">Oddiy</span>
+                    <span class="course-type">Intensiv</span>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">🎬</div>
+                <h3>3D Max</h3>
+                <p>3D modellashtirish, animatsiya va vizualizatsiya san'atini o'rganing.</p>
+                <div class="course-types">
+                    <span class="course-type">Oddiy</span>
+                    <span class="course-type">Intensiv</span>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">🤖</div>
+                <h3>Robototexnika</h3>
+                <p>Arduino, Raspberry Pi va sun'iy intellekt bilan robotlar yarating.</p>
+                <div class="course-types">
+                    <span class="course-type">Oddiy</span>
+                    <span class="course-type">Intensiv</span>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">📱</div>
+                <h3>SMM (Social Media Marketing)</h3>
+                <p>Ijtimoiy tarmoqlarni professional boshqaring va marketing strategiyalar yarating.</p>
+                <div class="course-types">
+                    <span class="course-type">Oddiy</span>
+                    <span class="course-type">Intensiv</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="teachers" class="teachers">
+        <h2 class="section-title">Bizning O'qituvchilar</h2>
+        <div class="teachers-grid">
+            <div class="teacher-card">
+                <div class="teacher-avatar">👨‍💻</div>
+                <h3>Alisher Karimov</h3>
+                <p>Frontend Developer</p>
+                <span class="teacher-country">🇺🇿 O'zbekiston</span>
+                <p style="margin-top: 1rem;">5 yillik tajriba, Google sertifikatlari</p>
+            </div>
+
+            <div class="teacher-card">
+                <div class="teacher-avatar">👩‍🎨</div>
+                <h3>Sarah Johnson</h3>
+                <p>Senior Designer</p>
+                <span class="teacher-country">🇺🇸 AQSH</span>
+                <p style="margin-top: 1rem;">8 yillik tajriba, Adobe Certified</p>
+            </div>
+
+            <div class="teacher-card">
+                <div class="teacher-avatar">👨‍🔬</div>
+                <h3>Dmitriy Petrov</h3>
+                <p>Backend Developer</p>
+                <span class="teacher-country">🇷🇺 Rossiya</span>
+                <p style="margin-top: 1rem;">10 yillik tajriba, Yandex mutaxassisi</p>
+            </div>
+
+            <div class="teacher-card">
+                <div class="teacher-avatar">👩‍💼</div>
+                <h3>Nilufar Rahimova</h3>
+                <p>SMM Specialist</p>
+                <span class="teacher-country">🇺🇿 O'zbekiston</span>
+                <p style="margin-top: 1rem;">6 yillik tajriba, 100+ muvaffaqiyatli loyiha</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2 class="section-title">Biz Haqimizda</h2>
+        <div class="about-content">
+            <div>
+                <p style="font-size: 1.1rem; margin-bottom: 1.5rem;">
+                    TECH NEXUS Academy 2020-yilda tashkil etilgan va bugungi kunda O'zbekistondagi eng yirik IT ta'lim
+                    markazlaridan biri hisoblanadi. Bizning maqsadimiz - yoshlarga zamonaviy texnologiyalar sohasida
+                    sifatli ta'lim berish va ularni xalqaro darajadagi mutaxassis qilib tayyorlash.
+                </p>
+                <p style="font-size: 1.1rem;">
+                    Biz nafaqat nazariy bilim beramiz, balki amaliy ko'nikmalar orqali o'quvchilarni real loyihalarda
+                    ishlashga tayyorlaymiz. Har bir o'quvchi o'z portfoliosiga professional ishlarni qo'shadi.
+                </p>
+            </div>
+            <div class="about-image">
+                <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="150" cy="150" r="120" fill="#B6B09F" opacity="0.3" />
+                    <circle cx="150" cy="150" r="80" fill="#B6B09F" opacity="0.5" />
+                    <circle cx="150" cy="150" r="40" fill="#F2F2F2" />
+                    <path d="M 150 30 L 160 60 L 150 150 L 140 60 Z" fill="#000000" opacity="0.7" />
+                    <path d="M 270 150 L 240 160 L 150 150 L 240 140 Z" fill="#000000" opacity="0.7" />
+                    <path d="M 150 270 L 160 240 L 150 150 L 140 240 Z" fill="#000000" opacity="0.7" />
+                    <path d="M 30 150 L 60 160 L 150 150 L 60 140 Z" fill="#000000" opacity="0.7" />
+                </svg>
+            </div>
+        </div>
+        <div class="stats">
+            <div class="stat-box">
+                <div class="stat-number">2500+</div>
+                <p>Bitiruvchilar</p>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">15+</div>
+                <p>Professional Ustozlar</p>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">6</div>
+                <p>Yo'nalishlar</p>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">95%</div>
+                <p>Ish Bilan Ta'minlash</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <h2 class="section-title">O'quvchilar Fikri</h2>
+        <div class="testimonials-container">
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="student-avatar">👦</div>
+                    <div>
+                        <h4>Javohir Abdullayev</h4>
+                        <p style="font-size: 0.9rem; color: var(--accent);">Frontend Developer</p>
+                    </div>
+                </div>
+                <div class="stars">★★★★★</div>
+                <p style="margin-top: 1rem;">
+                    "TECH NEXUS da Frontend kursini tugatdim. Ustozlar juda professional, darslar amaliy va tushunarli.
+                    Hozir yaxshi kompaniyada ishlayman. Rahmat!"
+                </p>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="student-avatar">👧</div>
+                    <div>
+                        <h4>Madina Yusupova</h4>
+                        <p style="font-size: 0.9rem; color: var(--accent);">Grafik Dizayner</p>
+                    </div>
+                </div>
+                <div class="stars">★★★★★</div>
+                <p style="margin-top: 1rem;">
+                    "Grafik dizayn kursi menga katta imkoniyatlar berdi. Hozir frilanserda ishlayman va yaxshi daromad
+                    topaman. Intensiv kursni tanlaganim uchun juda xursandman!"
+                </p>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="student-avatar">👨</div>
+                    <div>
+                        <h4>Sardor Rahimov</h4>
+                        <p style="font-size: 0.9rem; color: var(--accent);">Backend Developer</p>
+                    </div>
+                </div>
+                <div class="stars">★★★★★</div>
+                <p style="margin-top: 1rem;">
+                    "Backend dasturlash kursi orqali Python va Node.js ni mukammal o'rgandim. Xorijiy ustoz bilan
+                    ishlash juda foydali bo'ldi. Tavsiya qilaman!"
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <h2 class="section-title">Bog'lanish</h2>
+            <form class="contact-form" onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <label>Ismingiz:</label>
+                    <input type="text" required placeholder="Ismingizni kiriting">
+                </div>
+                <div class="form-group">
+                    <label>Telefon raqamingiz:</label>
+                    <input type="tel" required placeholder="+998 90 123 45 67">
+                </div>
+                <div class="form-group">
+                    <label>Email:</label>
+                    <input type="email" required placeholder="example@email.com">
+                </div>
+                <div class="form-group">
+                    <label>Qaysi kursga qiziqasiz?</label>
+                    <select
+                        style="padding: 0.8rem; border: 2px solid var(--accent); border-radius: 5px; background: var(--bg-primary); color: var(--text); font-size: 1rem;">
+                        <option>Grafik Dizayn</option>
+                        <option>Frontend Dasturlash</option>
+                        <option>Backend Dasturlash</option>
+                        <option>3D Max</option>
+                        <option>Robototexnika</option>
+                        <option>SMM</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Xabar:</label>
+                    <textarea placeholder="Savolingizni yozing..."></textarea>
+                </div>
+                <button type="submit" class="cta-button" style="width: 100%;">Yuborish</button>
+            </form>
+
+            <div class="contact-info">
+                <div class="info-box">
+                    <div class="info-icon">📞</div>
+                    <h3>Telefon</h3>
+                    <p>+998 90 123 45 67</p>
+                    <p>+998 91 234 56 78</p>
+                </div>
+                <div class="info-box">
+                    <div class="info-icon">📧</div>
+                    <h3>Email</h3>
+                    <p>info@technexus.uz</p>
+                    <p>support@technexus.uz</p>
+                </div>
+                <div class="info-box">
+                    <div class="info-icon">📍</div>
+                    <h3>Manzil</h3>
+                    <p>Toshkent shahar</p>
+                    <p>Chilonzor tumani, 12-kvartal</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>TECH NEXUS Academy</h3>
+                <p>Professional IT ta'lim markazi. Kelajagingizni biz bilan quring!</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon">📘</a>
+                    <a href="#" class="social-icon">📷</a>
+                    <a href="#" class="social-icon">📱</a>
+                    <a href="#" class="social-icon">▶️</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Kurslar</h3>
+                <ul>
+                    <li><a href="#courses">Grafik Dizayn</a></li>
+                    <li><a href="#courses">Frontend Dasturlash</a></li>
+                    <li><a href="#courses">Backend Dasturlash</a></li>
+                    <li><a href="#courses">3D Max</a></li>
+                    <li><a href="#courses">Robototexnika</a></li>
+                    <li><a href="#courses">SMM</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Havolalar</h3>
+                <ul>
+                    <li><a href="#home">Bosh sahifa</a></li>
+                    <li><a href="#teachers">O'qituvchilar</a></li>
+                    <li><a href="#about">Biz haqimizda</a></li>
+                    <li><a href="#testimonials">O'quvchilar fikri</a></li>
+                    <li><a href="#contact">Bog'lanish</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Aloqa</h3>
+                <ul>
+                    <li>📞 +998 90 123 45 67</li>
+                    <li>📞 +998 91 234 56 78</li>
+                    <li>📧 info@technexus.uz</li>
+                    <li>📍 Toshkent, Chilonzor 12-kvartal</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 TECH NEXUS Academy. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+</body>
+
+<script src="./main.js"></script>
+
+</html>
